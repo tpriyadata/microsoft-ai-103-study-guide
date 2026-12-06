@@ -117,6 +117,8 @@ Open-source study repository for **Exam AI-103: Developing AI Apps and Agents on
 | `AI-103_Exam_Booklet.docx` | Consolidated exam reference booklet |
 | `AI103_Exam_Prep_Tracker.xlsx` | Study tracker by domain and topic |
 
+The six files named in the table above are not in this repository. This pull request asks the maintainer to commit them if they can be shared.
+
 All HTML tools are self-contained (no build step, no dependencies) — open directly in a browser. Question banks are weighted to mirror the official domain distribution.
 
 ---
