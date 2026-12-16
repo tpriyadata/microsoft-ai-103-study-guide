@@ -10,65 +10,65 @@ Framework used: [../frameworks/model-selection-decision-framework.md](../framewo
 
 ## Q1
 A retail company receives 500,000 product reviews per day. Each review must be assigned one of five predefined sentiment categories. The categories rarely change. The company requires very low latency and wants to minimize inference cost.
-- A. Large language model with few-shot prompting
-- B. Small language model optimized for classification
+- A. Small language model optimized for classification
+- B. Large language model with few-shot prompting
 - C. Multimodal language model
 - D. Large language model with retrieval-augmented generation
 
-<details><summary>Answer</summary>B — fixed categories, high volume, low latency/cost priority = SLM.</details>
+<details><summary>Answer</summary>A — fixed categories, high volume, low latency/cost priority = SLM.</details>
 
 ---
 
 ## Q2
 A legal application receives a 150-page contract. Users can ask arbitrary questions such as "What obligations does the supplier have if delivery is delayed?" The application must provide detailed answers grounded in the contract.
-- A. Small language model performing classification
-- B. Large language model combined with retrieval
+- A. Azure AI Vision Image Analysis
+- B. Small language model performing classification
 - C. Azure AI Language sentiment analysis
-- D. Azure AI Vision Image Analysis
+- D. Large language model combined with retrieval
 
-<details><summary>Answer</summary>B — open-ended grounded Q&A over long text = LLM + retrieval.</details>
+<details><summary>Answer</summary>D — open-ended grounded Q&A over long text = LLM + retrieval.</details>
 
 ---
 
 ## Q3
 A company needs to process scanned invoices from many different vendors and layouts, extracting vendor name, invoice number, date, line items, and totals.
-- A. Azure AI Language
-- B. Azure AI Search
-- C. Azure AI Document Intelligence
+- A. Azure AI Search
+- B. Azure AI Document Intelligence
+- C. Azure AI Language
 - D. Small language model
 
-<details><summary>Answer</summary>C — structured extraction from scanned/varied-layout documents is Document Intelligence's purpose-built job.</details>
+<details><summary>Answer</summary>B — structured extraction from scanned/varied-layout documents is Document Intelligence's purpose-built job.</details>
 
 ---
 
 ## Q4
 A customer-service app receives either text ("Why is my device not working?") or an image (photo of a damaged device: "What's wrong with this?"). It must reason about both and generate a natural-language response.
-- A. Text-only LLM
+- A. Multimodal model
 - B. SLM
-- C. Multimodal model
+- C. Text-only LLM
 - D. Embedding model
 
-<details><summary>Answer</summary>C — mixed text/image input requires multimodal support.</details>
+<details><summary>Answer</summary>A — mixed text/image input requires multimodal support.</details>
 
 ---
 
 ## Q5
 A company wants to summarize millions of short internal status messages (under 100 tokens each) into a fixed format with no complex reasoning required.
-- A. Large reasoning model
-- B. Small language model
-- C. Multimodal model
-- D. Document Intelligence
+- A. Multimodal model
+- B. Document Intelligence
+- C. Large reasoning model
+- D. Small language model
 
-<details><summary>Answer</summary>B — short input, fixed format, high volume, low complexity = SLM.</details>
+<details><summary>Answer</summary>D — short input, fixed format, high volume, low complexity = SLM.</details>
 
 ---
 
 ## Q6
 A RAG application must find documents semantically related to a user's question even when exact words don't match.
-- A. Speech recognition
+- A. Sentiment analysis
 - B. Embeddings and vector search
-- C. Sentiment analysis
-- D. OCR
+- C. OCR
+- D. Speech recognition
 
 <details><summary>Answer</summary>B — semantic (meaning-based) matching is what embeddings + vector search are for.</details>
 
@@ -76,42 +76,42 @@ A RAG application must find documents semantically related to a user's question 
 
 ## Q7
 A hospital wants to analyze medical images and produce a natural-language description of findings for physician review.
-- A. Text-only SLM
-- B. Multimodal model capable of image understanding
-- C. Text embedding model
-- D. Azure AI Language key phrase extraction
+- A. Text embedding model
+- B. Text-only SLM
+- C. Azure AI Language key phrase extraction
+- D. Multimodal model capable of image understanding
 
-<details><summary>Answer</summary>B — image input plus generated natural-language description = multimodal model.</details>
+<details><summary>Answer</summary>D — image input plus generated natural-language description = multimodal model.</details>
 
 ---
 
 ## Q8
 A company has a fixed list of 20 document categories and classifies 10 million text-only documents per month. Accuracy matters more than explanations.
 - A. LLM with a large prompt
-- B. Multimodal LLM
-- C. SLM or specialized classification model
-- D. Speech model
+- B. SLM or specialized classification model
+- C. Speech model
+- D. Multimodal LLM
 
-<details><summary>Answer</summary>C — fixed categories, huge volume, no explanation needed = SLM/classification model, not a general LLM.</details>
+<details><summary>Answer</summary>B — fixed categories, huge volume, no explanation needed = SLM/classification model, not a general LLM.</details>
 
 ---
 
 ## Q9
 A developer needs to convert customer phone conversations into text, which is then passed to an LLM.
-- A. Azure AI Language
-- B. Azure AI Speech
-- C. Azure AI Search
-- D. Document Intelligence
+- A. Azure AI Speech
+- B. Document Intelligence
+- C. Azure AI Language
+- D. Azure AI Search
 
-<details><summary>Answer</summary>B — audio-to-text conversion is Azure AI Speech's job, upstream of the LLM.</details>
+<details><summary>Answer</summary>A — audio-to-text conversion is Azure AI Speech's job, upstream of the LLM.</details>
 
 ---
 
 ## Q10
 An application must translate customer messages from Japanese to English in real time, with no reasoning or explanation needed.
-- A. LLM
+- A. Multimodal LLM
 - B. Azure AI Translator
-- C. Multimodal LLM
+- C. LLM
 - D. Azure AI Search
 
 <details><summary>Answer</summary>B — pure translation with no reasoning requirement is a purpose-built Translator task, not an LLM task.</details>
@@ -121,33 +121,33 @@ An application must translate customer messages from Japanese to English in real
 ## Q11
 A company wants an AI assistant that understands a complex request, determines what information it needs, calls multiple tools, reasons over results, and generates a final response.
 - A. Simple SLM classifier
-- B. Large language model with tool/function-calling capabilities
-- C. OCR model
+- B. OCR model
+- C. Large language model with tool/function-calling capabilities
 - D. Sentiment analysis model
 
-<details><summary>Answer</summary>B — multi-step planning, tool orchestration, and reasoning is core LLM agentic capability.</details>
+<details><summary>Answer</summary>C — multi-step planning, tool orchestration, and reasoning is core LLM agentic capability.</details>
 
 ---
 
 ## Q12
 An application receives a photo of a restaurant menu and the user asks "Which dishes contain mushrooms?"
-- A. Text-only LLM
-- B. Multimodal model
+- A. Text embedding model
+- B. Text-only LLM
 - C. SLM classifier
-- D. Text embedding model
+- D. Multimodal model
 
-<details><summary>Answer</summary>B — reading and reasoning over an image requires multimodal capability.</details>
+<details><summary>Answer</summary>D — reading and reasoning over an image requires multimodal capability.</details>
 
 ---
 
 ## Q13
 A company wants to detect person names, locations, organizations, and dates in millions of customer messages, with no generated responses needed.
-- A. Large language model
-- B. Azure AI Language named entity recognition
-- C. Multimodal model
+- A. Azure AI Language named entity recognition
+- B. Multimodal model
+- C. Large language model
 - D. Azure AI Speech
 
-<details><summary>Answer</summary>B — named entity recognition is a purpose-built Azure AI Language capability, not a generation task.</details>
+<details><summary>Answer</summary>A — named entity recognition is a purpose-built Azure AI Language capability, not a generation task.</details>
 
 ---
 
@@ -155,8 +155,8 @@ A company wants to detect person names, locations, organizations, and dates in m
 A developer needs to extract text characters from photos of street signs and product labels, with no need to understand meaning.
 - A. OCR
 - B. LLM reasoning
-- C. Sentiment analysis
-- D. Embeddings
+- C. Embeddings
+- D. Sentiment analysis
 
 <details><summary>Answer</summary>A — pure character extraction from images is OCR, not a reasoning task.</details>
 
@@ -164,12 +164,12 @@ A developer needs to extract text characters from photos of street signs and pro
 
 ## Q15
 A startup is building a technical support chatbot. Users describe problems many different ways; the system must reason through troubleshooting and produce customized explanations. Traffic is low and answer quality is prioritized over cost.
-- A. SLM
-- B. LLM
-- C. Traditional classifier
-- D. OCR model
+- A. OCR model
+- B. SLM
+- C. LLM
+- D. Traditional classifier
 
-<details><summary>Answer</summary>B — open-ended reasoning, variable phrasing, and quality-over-cost priority all point to LLM.</details>
+<details><summary>Answer</summary>C — open-ended reasoning, variable phrasing, and quality-over-cost priority all point to LLM.</details>
 
 ---
 
@@ -186,47 +186,47 @@ A financial organization processes millions of documents and needs a yes/no chec
 
 ## Q17
 A developer building an image Q&A app discovers the selected text-only model cannot accept image input.
-- A. Convert the image directly into an embedding and send it to the text-only model
-- B. Select a multimodal model that supports image input
-- C. Increase the model's context window
-- D. Use a larger system prompt
+- A. Use a larger system prompt
+- B. Convert the image directly into an embedding and send it to the text-only model
+- C. Select a multimodal model that supports image input
+- D. Increase the model's context window
 
-<details><summary>Answer</summary>B — this is the modality-mismatch trap: no prompt or context-window trick fixes a model that can't accept the input type.</details>
+<details><summary>Answer</summary>C — this is the modality-mismatch trap: no prompt or context-window trick fixes a model that can't accept the input type.</details>
 
 ---
 
 ## Q18
 A company wants to search 5 million internal documents and generate answers based on retrieved content.
 - A. LLM alone
-- B. Azure AI Search + embeddings/vector or hybrid retrieval + LLM
-- C. SLM alone
-- D. Azure AI Speech + LLM
+- B. SLM alone
+- C. Azure AI Speech + LLM
+- D. Azure AI Search + embeddings/vector or hybrid retrieval + LLM
 
-<details><summary>Answer</summary>B — large-scale grounded retrieval-augmented generation needs the full search + retrieval + LLM stack.</details>
+<details><summary>Answer</summary>D — large-scale grounded retrieval-augmented generation needs the full search + retrieval + LLM stack.</details>
 
 ---
 
 ## Q19
 A developer needs to determine whether text violates a company's content policy, using a specialized Azure AI capability rather than a general-purpose LLM judgment call.
-- A. Azure AI Content Safety
-- B. Azure AI Speech
-- C. Azure AI Search
-- D. Azure AI Document Intelligence
+- A. Azure AI Search
+- B. Azure AI Content Safety
+- C. Azure AI Document Intelligence
+- D. Azure AI Speech
 
-<details><summary>Answer</summary>A — content moderation has a dedicated, purpose-built service: Azure AI Content Safety.</details>
+<details><summary>Answer</summary>B — content moderation has a dedicated, purpose-built service: Azure AI Content Safety.</details>
 
 ---
 
 ## Q20 — EXAM TRAP
 A company reads incoming customer emails and produces a structured JSON object (category, priority, customer_issue, recommended_action) from a fixed set of 8 categories and predefined actions. Millions of emails monthly; cost minimization and consistent output are priorities.
-- A. Use the largest available multimodal model for every email
-- B. Use an SLM or specialized classification/extraction model with structured output
-- C. Use OCR followed by a multimodal model
+- A. Use OCR followed by a multimodal model
+- B. Use the largest available multimodal model for every email
+- C. Use an SLM or specialized classification/extraction model with structured output
 - D. Use Azure AI Speech followed by an LLM
 
-<details><summary>Answer</summary>B — fixed categories/actions, high volume, cost priority, consistent structured output = SLM/specialized extraction model, not a large multimodal model (the "bigger model" trap from the framework's exam-trick notes).</details>
+<details><summary>Answer</summary>C — fixed categories/actions, high volume, cost priority, consistent structured output = SLM/specialized extraction model, not a large multimodal model (the "bigger model" trap from the framework's exam-trick notes).</details>
 
 ---
 
 ## Answer key (quick scan)
-1B · 2B · 3C · 4C · 5B · 6B · 7B · 8C · 9B · 10B · 11B · 12B · 13B · 14A · 15B · 16C · 17B · 18B · 19A · 20B
+1A · 2D · 3B · 4A · 5D · 6B · 7D · 8B · 9A · 10B · 11C · 12D · 13A · 14A · 15C · 16C · 17C · 18D · 19B · 20C

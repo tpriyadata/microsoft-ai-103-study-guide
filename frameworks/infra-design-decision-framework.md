@@ -4,9 +4,10 @@ Belongs to: [../topics/domain-1-plan-manage/infra-design.md](../topics/domain-1-
 
 ## Decision tree
 
-1. **Does the scenario describe multiple teams/departments sharing compute, connections, or governance?**
-   → Yes: **Hub-based projects** (one hub, multiple projects underneath).
-   → No (single isolated team/app): **Standalone Foundry project**.
+1. **How much separation do the teams need?**
+   → Shared models, connections and governance: **one Foundry resource, one project per team or use case**.
+   → Autonomy, separate governance or cost tracking per business group: **a separate Foundry resource per group**.
+   → No shared quota at all: **separate subscriptions**, because quota is assigned to the subscription.
 
 2. **Does the scenario mention data residency, "must not be publicly accessible," regulated industry compliance, or VNet requirements?**
    → Yes: **Private endpoint / VNet injection**, managed identity, keyless credentials.
@@ -21,8 +22,18 @@ Belongs to: [../topics/domain-1-plan-manage/infra-design.md](../topics/domain-1-
 
 ## Most important exam trick
 
-Watch for scenarios that describe **multiple teams needing isolated budgets** — that's a trap for "hub" even though hubs are about *shared* resources. Isolated budget/quota per team, even under a shared governance umbrella, often still points to **standalone projects** with centrally managed policies, not a single hub where everyone draws from the same pool. Read whether the constraint is about **sharing infrastructure** (→ hub) or **isolating cost/quota** (→ standalone), because those two requirements can appear in the same paragraph and pull in opposite directions.
+Separate the three things a scenario can ask you to isolate: **work** (project), **governance and cost** (resource), and **quota** (subscription). "Multiple teams" alone does not tell you which one is meant.
+
+If an option mentions a hub, check whether the scenario needs a classic feature such as prompt flow. If not, prefer a Foundry resource with projects.
 
 ## Related
 - Topic: [../topics/domain-1-plan-manage/infra-design.md](../topics/domain-1-plan-manage/infra-design.md)
 - Practice: [../mock-tests/infra-design-quiz.md](../mock-tests/infra-design-quiz.md)
+
+## Sources
+
+Last verified: 2026-12-16
+
+- [Microsoft Foundry architecture](https://learn.microsoft.com/azure/foundry/concepts/architecture)
+- [Plan a Foundry rollout](https://learn.microsoft.com/azure/foundry/concepts/planning)
+- [Quota management](https://learn.microsoft.com/azure/foundry/how-to/quota)

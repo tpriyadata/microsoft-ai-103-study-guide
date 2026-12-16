@@ -16,21 +16,9 @@ The **mask determines where the model is allowed to make changes**.
 
 ## 1. What is inpainting?
 
-Suppose you have this image:
+Suppose you have a photo of a room with a chair in it.
 
-![Image](https://images.openai.com/static-rsc-4/rivutjpyxkAFpvdJ0tRHJEpikP6xUOkEZO8hgvC8QUPfRSpLqV8m9z7F8kbkWUF23f1WlmHf4STp1p-M-TFYoM3YAdkYuCR1YKBpqxl-bMlZrdz3gkYdfWG97qZvsGgToFahOm-QRhf8ydj2Lp7ghFnZ3OeU7xSzD4oOZHz_NghqOqosvip2vtaGjAZ3fpx1?purpose=fullsize)
-
-![Image](https://images.openai.com/static-rsc-4/ijzAffl5waDG-85O9CTWLAeBBW8XMgP6BlNtbePfA1DKM6-Tl21aK-m32FJgqtTZmHvUoPu-EmuY4xSN_JblU7TMo4QKyxz2ATLO7l2EqMn8aFSjeznXEQMbHx-RjopfazGTHU6uHCEBmLJWF31u3QYRrYJ3gXB8FlPiP7zDQhugHeqCz7srVkIL9sbG0RnA?purpose=fullsize)
-
-![Image](https://images.openai.com/static-rsc-4/UTKdyga_-VPcI8YA4yWOQLzlFQLNFfXlK8VtBGxMN793ba2CdXSIHq9r_AZekjA6fQ2qf66Z1hXFmfcg48oKbXhbnhCWoL-a5ApWM1MTY-_Nobqvgbgk8L-y6JEFjd0xgLe-Gacq3Xd0Rw1wZoh3CKbAklMfMHAdWfL_mJnqAO3oX8e4mhvV_IN_abyfWjDz?purpose=fullsize)
-
-![Image](https://images.openai.com/static-rsc-4/wx2NbZ1wlrEj0EltNYUd1uyftRqQ3O0MCTIt8vKqcTKaycMHQK1JODQEj7kdOjho8kzfVXVZozvNk20DG3BiI7pp41p0PULezpE8_KBdyQwgp-zppMhk9bls1ngjf2YEx8x5SbbLTnLYMTjc1uEKqxCFVw9u4L2r8ww-qCLa8dBYtp0JZ1lOJ6EFRUeWaqNN?purpose=fullsize)
-
-![Image](https://images.openai.com/static-rsc-4/02O_usupzM5hS0wy5c9iSUi10WijI9LMPkUars3yA7LVXWcsStSLQRHcNoEhzKaNq0HbcHKlD3lAUlJVp3N8IC24R9NQhUs9uovetB1xG-nM2qeik3tjDllyYAPP5CbFAn-hK6IbgAiQ3bMJiX473HZPk4uiyWXS56I6cqzLRNor0Ptu9axX3EvUpcfmY0q9?purpose=fullsize)
-
-![Image](https://images.openai.com/static-rsc-4/z5J-QUQcqR4C74sAgXrnak2q4N9HKTEeHA8ZTalWeFEJxLYNxM-zK8qf288AY-zVyIMZ39yxsIAD-qNItOZ_YJKBOEgtacJ43FB6tCbpWZA6kvv0QEEYL1RGKznuZm_yVD4OKoMMfppQsAW4ySojsU2TqGBkIKBcymV863UJV7Jm6KgKqpbtmRWWUD66jwbQ?purpose=fullsize)
-
-You want to remove a chair from the image.
+You want to remove the chair.
 
 You provide:
 

@@ -35,7 +35,7 @@ The model doesn't need to memorize the policy.
 
 Instead:
 
-```text id="j7m3qa"
+```text
 User question
       ↓
 Retrieve relevant policy
@@ -51,7 +51,7 @@ Generate grounded answer
 
 A typical Azure RAG architecture:
 
-```text id="7x0q4p"
+```text
                 Documents
                     ↓
               Data ingestion
@@ -105,7 +105,7 @@ Break them into smaller **chunks**.
 
 Example:
 
-```text id="q5n8vp"
+```text
 100-page document
        ↓
  ┌─────┬─────┬─────┬─────┐
@@ -129,7 +129,7 @@ An **embedding** converts text into a numerical vector representing its semantic
 
 Conceptually:
 
-```text id="e3x9qk"
+```text
 "How much vacation do employees receive?"
                     ↓
               Embedding model
@@ -214,7 +214,7 @@ The retrieved information is inserted into the LLM's prompt.
 
 Conceptually:
 
-```text id="v7k2mp"
+```text
 System instructions
        +
 User question
@@ -272,7 +272,7 @@ Input:
 
 Pipeline:
 
-```text id="c2h5zm"
+```text
 Claims
   ↓
 LLM
@@ -299,7 +299,7 @@ Ask the model for a defined schema.
 
 Example:
 
-```text id="x6r1wa"
+```text
 {
   "claim_id": "C123",
   "incident_type": "water_damage",

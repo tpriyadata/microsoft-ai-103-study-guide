@@ -47,7 +47,7 @@ The model analyzes the image and answers based on the **visual context**.
 
 For visual QA:
 
-```text id="q8c2wx"
+```text
        Image
          +
       Question
@@ -139,7 +139,7 @@ A grounded system may identify its location in the image, potentially using coor
 
 Conceptually:
 
-```text id="j2j3r4"
+```text
 Image
 ┌─────────────────────────┐
 │                         │
@@ -192,7 +192,7 @@ This distinction is especially useful for AI-103.
 
 ### Text RAG
 
-```text id="8v1w5k"
+```text
 Question
    ↓
 Search text documents
@@ -206,7 +206,7 @@ Answer
 
 ### Visual grounded QA
 
-```text id="5w9c0m"
+```text
 Question
    +
 Image / visual context
@@ -220,7 +220,7 @@ Answer grounded in visual evidence
 
 A production system can combine both:
 
-```text id="0z4n6x"
+```text
                   User Question
                        ↓
               ┌────────┴────────┐
