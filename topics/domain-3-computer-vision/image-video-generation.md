@@ -22,7 +22,7 @@ Example:
 
 > "A modern AI laboratory with glass walls, cinematic lighting, photorealistic."
 
-```text id="z4zv5x"
+```text
 Text prompt
     ↓
 Image generation model
@@ -59,7 +59,7 @@ Example:
 
 > "A drone flying over a modern city at sunset, cinematic camera movement."
 
-```text id="p5tq0s"
+```text
 Text prompt
     ↓
 Video generation model
@@ -93,7 +93,7 @@ You can provide an existing room image and request:
 
 > "Redesign this room in a modern minimalist style while maintaining the room's layout."
 
-```text id="a6s4qe"
+```text
 Reference image
        +
      Prompt
@@ -145,7 +145,7 @@ A still image of a car.
 
 > "Camera slowly moves around the car while the headlights turn on."
 
-```text id="x4w2nk"
+```text
 Reference image
        +
      Prompt
@@ -259,7 +259,7 @@ When using reference media, remember:
 
 For example:
 
-```text id="t7y3hs"
+```text
 Reference image
   ↓
 "Keep the same building structure,

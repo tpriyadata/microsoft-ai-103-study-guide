@@ -18,7 +18,7 @@ Converts **generated text into spoken audio**.
 
 The agent sits between them.
 
-```text id="8p3k2m"
+```text
       User speaks
           ↓
    Speech-to-Text
@@ -107,7 +107,7 @@ Spoken audio
 
 A production voice agent can look like:
 
-```text id="n4q7tz"
+```text
 ┌──────────────┐
 │ User speaks  │
 └──────┬───────┘
@@ -131,7 +131,7 @@ A production voice agent can look like:
 
 The agent can also call tools:
 
-```text id="b8x2qm"
+```text
                  ┌── Search
                  │
 User → STT → Agent ──→ CRM
@@ -210,7 +210,7 @@ A good voice agent should minimize the delay between:
 
 The pipeline may therefore use streaming:
 
-```text id="c2r5vn"
+```text
 User speech
     ↓
 Streaming STT
@@ -300,7 +300,7 @@ Example:
 
 > User: "What is the return policy for this product?"
 
-```text id="k7m4qx"
+```text
 Speech
   ↓
 STT

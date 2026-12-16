@@ -63,7 +63,7 @@ Think of it as the tool's **contract**.
 
 For example:
 
-```text id="0e6x6c"
+```text
 Tool: get_weather
 
 Input:
@@ -123,7 +123,7 @@ Instead, connect the agent to appropriate data sources.
 
 ### Common pattern
 
-```text id="5v5j5p"
+```text
 User
  ↓
 Agent

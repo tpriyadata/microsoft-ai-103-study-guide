@@ -20,7 +20,7 @@ The key exam idea is to **process only the relevant portions of a video** rather
 
 For example:
 
-```text id="7h2k9p"
+```text
 2-hour video
      ↓
 ┌────────┬────────┬────────┬────────┐
@@ -54,7 +54,7 @@ Segmenting allows you to focus computation on **relevant content**.
 
 A common architecture:
 
-```text id="z2m5qa"
+```text
 Video
   ↓
 Ingestion
@@ -153,7 +153,7 @@ For a long video, processing every frame can be expensive.
 
 Instead, sample frames at an appropriate interval:
 
-```text id="d6s8xq"
+```text
 Video
 │
 ├── Frame 1      ✓
@@ -201,7 +201,7 @@ For example:
 
 A useful pipeline might be:
 
-```text id="f1j8q2"
+```text
 Video
  ├──→ Frames → Vision analysis
  │
@@ -222,7 +222,7 @@ The goal isn't always to simply describe frames.
 
 You may want to extract structured information such as:
 
-```text id="8z1n0w"
+```text
 Timestamp: 00:14:32
 Event: Person entered restricted area
 Confidence: 0.94
@@ -241,7 +241,7 @@ Video analysis is often just **one step** in a larger workflow.
 
 ### Example: manufacturing
 
-```text id="5g6q0c"
+```text
 Production video
       ↓
 Segment relevant period
@@ -257,7 +257,7 @@ Send alert / create work order
 
 ### Example: retail
 
-```text id="j8r3kf"
+```text
 Store video
     ↓
 Analyze customer movement
@@ -271,7 +271,7 @@ Notify store management
 
 ### Example: security
 
-```text id="a4s8qm"
+```text
 Camera video
     ↓
 Segment

@@ -31,7 +31,7 @@ Instead of:
 
 Use:
 
-```text id="f0xj3a"
+```text
 You are a technical analyst.
 
 Summarize the document for a software engineering team.
@@ -90,7 +90,7 @@ For complicated tasks, don't necessarily ask the model to solve everything in on
 
 Break the problem into stages.
 
-```text id="zj0h4k"
+```text
 Input
   ↓
 Extract information
@@ -112,7 +112,7 @@ This can improve reliability because each stage has a clearer responsibility.
 
 Basic pattern:
 
-```text id="m7g3c8"
+```text
 User request
       ↓
 Generate answer
@@ -162,7 +162,7 @@ A common reflection loop is:
 
 For example:
 
-```text id="q9h0pk"
+```text
              ┌─────────────┐
              │   Generate  │
              └──────┬──────┘
@@ -253,7 +253,7 @@ A model can evaluate another model's output.
 
 Example:
 
-```text id="0y2k4e"
+```text
 Model A
    ↓
 Generates answer
@@ -327,7 +327,7 @@ Evaluate again
 
 A production-quality workflow might look like:
 
-```text id="6gk4fp"
+```text
                     ┌──────────────┐
                     │ User Request │
                     └──────┬───────┘

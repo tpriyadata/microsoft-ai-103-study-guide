@@ -28,7 +28,7 @@ A production AI application should let you answer:
 
 Example:
 
-```text id="q4m7xs"
+```text
 User request
      ↓
 Agent
@@ -52,7 +52,7 @@ A user asks:
 
 The trace might show:
 
-```text id="k3v8na"
+```text
 Request
   ├── Agent planning       120 ms
   ├── Search                80 ms
@@ -76,7 +76,7 @@ Think:
 
 Example:
 
-```text id="7k2pqm"
+```text
 TRACE: Customer question
 │
 ├── Span: Agent planning
@@ -113,7 +113,7 @@ You may track:
 
 ### Example
 
-```text id="m6n9qp"
+```text
 Request:
 Input tokens:      2,000
 Output tokens:       500
@@ -134,7 +134,7 @@ Suppose your application is slow.
 
 You could discover:
 
-```text id="v5r8cw"
+```text
 Normal request:
 1,500 tokens → 1.2 sec
 
@@ -158,7 +158,7 @@ This is why token metrics are an important part of AI observability.
 
 For an AI application:
 
-```text id="t2q6yk"
+```text
 Total latency
      ↓
 ┌───────────────────────────┐
@@ -199,7 +199,7 @@ Useful for measuring **overall completion time**.
 
 Example:
 
-```text id="z8x4qb"
+```text
 Request
   ↓
 800 ms
@@ -223,7 +223,7 @@ RAG applications have additional components to trace.
 
 Example:
 
-```text id="p3m8vx"
+```text
 User question
       ↓
 Query transformation
@@ -265,7 +265,7 @@ Without tracing, these problems can be difficult to distinguish.
 
 Agentic applications are even more important to trace because an agent may perform:
 
-```text id="c5n7mw"
+```text
 User
  ↓
 Agent
