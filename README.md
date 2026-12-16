@@ -1,6 +1,6 @@
 # Microsoft AI-103 Study Guide: Azure AI Apps and Agents Developer
 
-Open-source study repository for **Exam AI-103: Developing AI Apps and Agents on Azure**. It includes scenario-based practice questions, domain breakdowns aligned to the official Skills Measured outline, Python SDK implementations, and hands-on agentic workflows.
+Open-source study repository for **Exam AI-103: Developing AI Apps and Agents on Azure**. It includes topic notes, decision frameworks, and scenario-based practice questions, organized by the official Skills Measured outline.
 
 > Aligned to the official Skills Measured outline (updated April 16, 2026). Verify against the [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103) before relying on any domain weight or topic below — Microsoft revises beta exams frequently.
 
@@ -106,18 +106,15 @@ Open-source study repository for **Exam AI-103: Developing AI Apps and Agents on
 
 ---
 
-## 🗂️ Practice Materials in This Repo
+## 🗂️ Study Materials in This Repo
 
-| File | Description |
-|---|---|
-| `AI-103_Knowledge_Check_50.html` | 50-question knowledge check with domain filtering and immediate feedback |
-| `AI-103_Mock_Exam_60.html` | 60-question timed mock (90 min, feedback on submission only) |
-| `AI-103_Practice_Hard_250.html` | 250-question hard-mode bank with confusable near-miss distractors |
-| `AI-103_Gap_Topics_Study_Guide.docx` | Nine-section guide covering gaps in the official learning path |
-| `AI-103_Exam_Booklet.docx` | Consolidated exam reference booklet |
-| `AI103_Exam_Prep_Tracker.xlsx` | Study tracker by domain and topic |
-
-All HTML tools are self-contained (no build step, no dependencies) — open directly in a browser. Question banks are weighted to mirror the official domain distribution.
+| Domain | Topic notes | Decision framework | Practice questions |
+|---|---|---|---|
+| 1. Plan and manage | [4 topics](topics/domain-1-plan-manage) | [Infrastructure design](frameworks/infra-design-decision-framework.md) | [Infrastructure design (10)](mock-tests/infra-design-quiz.md) |
+| 2. Generative AI and agents | [5 topics](topics/domain-2-generative-agentic) | [Model selection](frameworks/model-selection-decision-framework.md) | [Model selection (10)](mock-tests/model-selection-quiz.md), [hard mode (20)](mock-tests/model-selection-quiz-hardmode.md) |
+| 3. Computer vision | [4 topics](topics/domain-3-computer-vision) | Not yet written | Not yet written |
+| 4. Text analysis | [3 topics](topics/domain-4-text-analysis) | Not yet written | Not yet written |
+| 5. Information extraction | Not yet written | Not yet written | Not yet written |
 
 ---
 
@@ -148,7 +145,7 @@ All HTML tools are self-contained (no build step, no dependencies) — open dire
 - [Official AI-103 Study Guide (Skills Measured)](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103)
 - [Microsoft Practice Assessments](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
 - [Official Exam Sandbox](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/#exam-prepare-options)
-- [AI-103T00 Learning Path](https://learn.microsoft.com/en-us/training/) (covers roughly 75% of exam content; see the gap guide for the rest)
+- [AI-103T00 Learning Path](https://learn.microsoft.com/en-us/training/)
 
 ---
 
