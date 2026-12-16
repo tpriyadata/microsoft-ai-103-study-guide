@@ -1,6 +1,3 @@
-﻿# Design Azure Infrastructure for AI Apps and Agent-Based Solutions
-
-**Exam skill:** Design Azure infrastructure for AI applications and agent-based solutions.
 # Design Azure Infrastructure for AI Apps and Agent-Based Solutions
 
 **Exam skill:** Design Azure infrastructure for AI applications and agent-based solutions.
@@ -12,21 +9,26 @@ Design the Azure infrastructure based on **what the AI application needs to do, 
 
 For AI-103, think in terms of this architecture:
 
-**User/Application → Azure AI Foundry Project → Model/Agent → Tools & Data → Security/Networking → Monitoring**
+**User/Application → Microsoft Foundry Project → Model/Agent → Tools & Data → Security/Networking → Monitoring**
 
-### 1. Azure AI Foundry
+### 1. Microsoft Foundry
 
-**Azure AI Foundry** is the primary environment for building and managing AI applications and agents.
+**Microsoft Foundry** is the primary environment for building and managing AI applications and agents.
 
 Know the distinction:
 
 | Component            | Purpose                                                                                   |
 | -------------------- | ----------------------------------------------------------------------------------------- |
-| **Foundry resource** | Azure resource that provides the AI development/service environment                       |
+| **Foundry resource** | Top-level resource for governance, networking, security and model deployments             |
 | **Foundry project**  | Workspace for organizing models, agents, connections, evaluations, and application assets |
-| **Hub**              | Shared organizational foundation for projects, governance, security, and resources        |
 | **Model deployment** | Makes a selected model available for inference                                            |
 | **Agent**            | AI application that can reason, use instructions, tools, and data                         |
+
+**Where things live:** one Foundry resource holds several projects. Projects reuse the resource's model deployments and connections. A connection can also be scoped to one project when its data is sensitive.
+
+**Hubs are the classic option.** Hub-based projects still appear in the classic portal for some features, such as prompt flow. For new work, use a Foundry resource with projects.
+
+**Quota is not isolated by project.** Quota is assigned to a subscription, by model and deployment type, and usually by region. You can divide it between deployments, but teams that must share no quota need separate subscriptions.
 
 ### 2. Choose the right model deployment
 
@@ -121,7 +123,7 @@ User
   ↓
 Application / API
   ↓
-AI Foundry Agent
+Foundry Agent
   ↓
  ┌───────────────┬───────────────┬───────────────┐
  ↓               ↓               ↓
@@ -159,7 +161,7 @@ When you see an architecture scenario, ask these questions in order:
 
 ### **2. WHERE should it run?**
 
-* Azure AI Foundry
+* Microsoft Foundry
 * Azure AI services
 * Azure compute/container services
 * Serverless application hosting
@@ -214,9 +216,10 @@ For an AI infrastructure question, mentally walk through:
 
 | If the question says...           | Think...                                 |
 | --------------------------------- | ---------------------------------------- |
-| Build/manage AI apps and agents   | **Azure AI Foundry**                     |
+| Build/manage AI apps and agents   | **Microsoft Foundry**                     |
 | Organize AI project assets        | **Foundry project**                      |
-| Shared governance across projects | **Hub**                                  |
+| Shared governance across projects | **One Foundry resource, many projects**  |
+| Autonomy and cost tracking per business group | **A Foundry resource per group** |
 | RAG/document retrieval            | **Azure AI Search**                      |
 | Private Azure connectivity        | **Private Endpoint**                     |
 | Avoid storing credentials in code | **Managed Identity**                     |
@@ -230,9 +233,11 @@ For an AI infrastructure question, mentally walk through:
 ### One-line exam rule
 
 > **Design the smallest secure Azure architecture that gives the AI application the model, data, tools, connectivity, identity, and monitoring it actually needs.**
-md
 
-## Referenced by
-- mock-tests/infra-design-quiz.md
-- mock-tests/infra-design-quiz-hardmode.md
-- frameworks/infra-design-decision-framework.md
+## Sources
+
+Last verified: 2026-12-16
+
+- [Microsoft Foundry architecture](https://learn.microsoft.com/azure/foundry/concepts/architecture)
+- [Plan a Foundry rollout](https://learn.microsoft.com/azure/foundry/concepts/planning)
+- [Quota management](https://learn.microsoft.com/azure/foundry/how-to/quota)
