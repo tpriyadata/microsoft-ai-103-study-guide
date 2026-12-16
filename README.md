@@ -114,7 +114,7 @@ Open-source study repository for **Exam AI-103: Developing AI Apps and Agents on
 | 2. Generative AI and agents | [6 topics](topics/domain-2-generative-agentic) | [Model selection](frameworks/model-selection-decision-framework.md) | [Model selection (10)](mock-tests/model-selection-quiz.md), [hard mode (20)](mock-tests/model-selection-quiz-hardmode.md) |
 | 3. Computer vision | [4 topics](topics/domain-3-computer-vision) | Not yet written | Not yet written |
 | 4. Text analysis | [3 topics](topics/domain-4-text-analysis) | Not yet written | Not yet written |
-| 5. Information extraction | Not yet written | Not yet written | Not yet written |
+| 5. Information extraction | [2 topics](topics/domain-5-information-extraction) | Not yet written | Not yet written |
 
 ---
 
