@@ -106,6 +106,12 @@ Open-source study repository for **Exam AI-103: Developing AI Apps and Agents on
 
 ---
 
+## 💳 Running the Code Examples
+
+This repo contains study notes and no keys or endpoints. To run a code example, use your own Azure subscription, resources and credentials. Any charges go to your subscription, so set a budget alert and delete resources you no longer need.
+
+---
+
 ## 🗂️ Study Materials in This Repo
 
 | Domain | Topic notes | Decision framework | Practice questions |
