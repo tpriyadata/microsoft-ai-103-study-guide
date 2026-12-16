@@ -160,3 +160,9 @@ This repository aligns with the topics covered in the official [Study guide for 
 
 ### 3. Limitation of Liability
 This software is provided "as-is" under the [MIT License](LICENSE). In no event shall the authors or copyright holders be liable for any claims, damages, or liabilities arising from the use of this material, including but not limited to local execution errors, downstream cloud configuration issues, or modifications made by third parties.
+
+## 👤 Author
+
+**Tamil Priya Balaji** 
+
+
