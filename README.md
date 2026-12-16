@@ -1,5 +1,15 @@
 # Microsoft AI-103 Study Guide: Azure AI Apps and Agents Developer
 
+[![Exam info](https://img.shields.io/badge/Exam%20Info-1F6FEB?style=for-the-badge)](#-exam-at-a-glance)
+[![Exam blueprint](https://img.shields.io/badge/Blueprint-8250DF?style=for-the-badge)](#-exam-blueprint--progress-tracker)
+[![Study materials](https://img.shields.io/badge/Study%20Materials-2DA44E?style=for-the-badge)](#%EF%B8%8F-study-materials-in-this-repo)
+[![Exam gotchas](https://img.shields.io/badge/Gotchas-BF8700?style=for-the-badge)](#%EF%B8%8F-known-exam-gotchas)
+[![Study resources](https://img.shields.io/badge/Resources-0F7B7B?style=for-the-badge)](#-key-study-resources)
+
+[![Microsoft Learn study guide](https://img.shields.io/badge/Microsoft%20Learn-Study%20Guide-0078D4?style=for-the-badge)](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103)
+[![Microsoft Learn certification page](https://img.shields.io/badge/Microsoft%20Learn-Certification-005A9E?style=for-the-badge)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/)
+[![Microsoft practice assessments](https://img.shields.io/badge/Microsoft%20Learn-Practice%20Assessments-107C10?style=for-the-badge)](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
+
 Open-source study repository for **Exam AI-103: Developing AI Apps and Agents on Azure**. It includes topic notes, decision frameworks, and scenario-based practice questions, organized by the official Skills Measured outline.
 
 > Aligned to the official Skills Measured outline (updated April 16, 2026). Verify against the [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103) before relying on any domain weight or topic below — Microsoft revises beta exams frequently.
