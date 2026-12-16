@@ -135,14 +135,9 @@ This repo contains study notes and no keys or endpoints. To run a code example, 
 
 ## 🏗️ Reference Architectures
 
-### Azure AI Foundry
-[![Azure AI Foundry](images/foundry/foundry-architecture.png)](https://azure.microsoft.com/en-us/products/ai-foundry)
-
-### Azure AI Search Pipeline
-[![Azure AI Search](images/ai-search/azure-ai-search-pipeline.png)](https://azure.microsoft.com/en-us/products/ai-services/ai-search)
-
-### RAG
-[![RAG](images/rag/rag-overview.png)](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation)
+- [Microsoft Foundry](https://azure.microsoft.com/en-us/products/ai-foundry)
+- [Azure AI Search](https://azure.microsoft.com/en-us/products/ai-services/ai-search)
+- [Retrieval-augmented generation](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation)
 
 ---
 
@@ -164,4 +159,4 @@ This repository is an independent study project developed for educational and po
 This repository aligns with the topics covered in the official [Study guide for Exam AI-103](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103). Use of this material does not guarantee a passing score on any official certification assessment.
 
 ### 3. Limitation of Liability
-This software is provided "as-is" under the MIT License. In no event shall the authors or copyright holders be liable for any claims, damages, or liabilities arising from the use of this material, including but not limited to local execution errors, downstream cloud configuration issues, or modifications made by third parties.
+This software is provided "as-is" under the [MIT License](LICENSE). In no event shall the authors or copyright holders be liable for any claims, damages, or liabilities arising from the use of this material, including but not limited to local execution errors, downstream cloud configuration issues, or modifications made by third parties.
