@@ -154,9 +154,9 @@ This repo contains study notes and no keys or endpoints. To run a code example, 
 ## 📚 Key Study Resources
 - [Official AI-103 Certification Page](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/)
 - [Official AI-103 Study Guide (Skills Measured)](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103)
-- [Microsoft Practice Assessments](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
+- [AI-103 Practice Assessment on AI Skills Navigator](https://aka.ms/AI103-PA) and [Microsoft Practice Assessments](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
 - [Official Exam Sandbox](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/#exam-prepare-options)
-- [AI-103T00 Learning Path](https://learn.microsoft.com/en-us/training/)
+- [AI-103T00 Course](https://learn.microsoft.com/en-us/training/courses/ai-103t00)
 
 ---
 
