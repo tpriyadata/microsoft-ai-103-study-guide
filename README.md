@@ -138,7 +138,7 @@ This repo contains study notes and no keys or endpoints. To run a code example, 
 - **Content Understanding pro mode** is preview-only and document-only — not GA.
 - **Prompt Shields**: know the *annotate* vs. *block* distinction.
 - **Image editing**: inpainting is signaled by mask/region language, not plain generation; `gpt-image-1` returns base64, not a URL.
-- **Terminology**: "Manager-Worker orchestration" and "Trace Logging" are not Microsoft terms. Use *Connected Agents*, *Multi-Agent Workflows*, and *OpenTelemetry-based tracing*. Treat non-official aggregated sources with caution.
+- **Terminology**: "Manager-Worker orchestration" is not a Microsoft term. Use *Connected Agents* or *Multi-Agent Workflows*. Treat non-official aggregated sources with caution.
 - **Document Intelligence vs. Content Understanding**: know which service the scenario is actually describing.
 
 ---
