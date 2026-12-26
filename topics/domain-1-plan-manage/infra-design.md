@@ -142,7 +142,7 @@ rather than:
 
 **Agent → unrestricted tool execution**
 
-This connects directly to the **agent oversight and tool-access constraints** topic you just studied.
+This connects directly to the **agent oversight and tool-access constraints** topic.
 
 ---
 
