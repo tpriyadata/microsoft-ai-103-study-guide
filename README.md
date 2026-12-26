@@ -63,7 +63,7 @@ Open-source study repository for **Exam AI-103: Developing AI Apps and Agents on
   - [ ] Define agent roles, goals, conversation tracking, tool schemas
   - [ ] Integrate retrieval, function calling, conversation memory
   - [ ] Integrate tools: APIs, knowledge stores, search, Content Understanding, custom functions
-  - [ ] Implement orchestrated multi-agent solutions (Connected Agents, Multi-Agent Workflows)
+  - [ ] Implement orchestrated multi-agent solutions (Multi-Agent Workflows; Connected Agents is classic)
   - [ ] Build autonomous / semi-autonomous workflows with safeguards and approval controls
   - [ ] Monitor deployed agents, evaluate behavior, perform error analysis
 - [ ] Optimize and operationalize generative AI systems
@@ -138,7 +138,7 @@ This repo contains study notes and no keys or endpoints. To run a code example, 
 - **Content Understanding pro mode** is preview-only and document-only — not GA.
 - **Prompt Shields**: know the *annotate* vs. *block* distinction.
 - **Image editing**: inpainting is signaled by mask/region language, not plain generation; `gpt-image-1` returns base64, not a URL.
-- **Terminology**: "Manager-Worker orchestration" is not a Microsoft term. Use *Connected Agents* or *Multi-Agent Workflows*. Treat non-official aggregated sources with caution.
+- **Terminology**: "Manager-Worker orchestration" is not a Microsoft term. Use *Multi-Agent Workflows*. *Connected Agents* is a classic feature and is deprecated. Treat non-official aggregated sources with caution.
 - **Document Intelligence vs. Content Understanding**: know which service the scenario is actually describing.
 
 ---
